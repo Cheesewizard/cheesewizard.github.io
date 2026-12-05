@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+# Keep the CV PDF out of search engine indexes. This only stops well-behaved crawlers;
+# the CV itself carries no phone number or personal email (contact is via LinkedIn).
+Disallow: /assets/philip-igo-cv.pdf
+
 Sitemap: https://cheesewizard.github.io/sitemap.xml
